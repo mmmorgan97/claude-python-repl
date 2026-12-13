@@ -1,0 +1,19 @@
+{
+  "name": "python-repl",
+  "version": "1.1.0",
+  "description": "Persistent Python REPL for Claude Code: variables and loaded data stay alive between calls, like Jupyter. Matplotlib figures come back as images.",
+  "author": {
+    "name": "mmmorgan97",
+    "url": "https://github.com/mmmorgan97"
+  },
+  "homepage": "https://github.com/mmmorgan97/claude-python-repl",
+  "repository": "https://github.com/mmmorgan97/claude-python-repl",
+  "license": "MIT",
+  "keywords": [
+    "python",
+    "repl",
+    "jupyter",
+    "data-analysis",
+    "mcp"
+  ]
+}

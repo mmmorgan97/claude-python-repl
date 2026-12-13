@@ -1,0 +1,17 @@
+{
+  "name": "claude-python-repl",
+  "owner": {
+    "name": "mmmorgan97",
+    "url": "https://github.com/mmmorgan97"
+  },
+  "description": "Persistent Python REPL plugin for Claude Code",
+  "plugins": [
+    {
+      "name": "python-repl",
+      "source": "./plugins/python-repl",
+      "description": "Persistent Python REPL for Claude Code: variables and loaded data stay alive between calls, like Jupyter. Matplotlib figures come back as images.",
+      "version": "1.1.0",
+      "category": "development"
+    }
+  ]
+}

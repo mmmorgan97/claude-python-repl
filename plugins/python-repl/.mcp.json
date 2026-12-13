@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "repl": {
+      "command": "python",
+      "args": [
+        "${CLAUDE_PLUGIN_ROOT}/servers/pyrepl_server.py"
+      ]
+    }
+  }
+}
